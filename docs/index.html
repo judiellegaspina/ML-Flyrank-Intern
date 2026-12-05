@@ -235,11 +235,11 @@
       <div class="abstract">
         <h2>Abstract</h2>
         <p>
-          This paper asks which content pages should be reviewed first for refresh or protection.
-          It uses the FlyRank anonymized starter data, with 30,000 pseudonymized content-item rows and a 30-day down-trend proxy.
-          It compares a transparent CTR/volume rule with Logistic Regression and uses a seeded client holdout to reduce group leakage.
-          On the held-out clients, the model measured Precision@50 of 0.64 versus 0.42 for the fixed rule and 0.511 at random-ranking base rate.
-          These results support human decision-making only: they do not predict future traffic or prove that a refresh will improve it.
+          This case study asks how FlyRank's content team could prioritize limited human review across pages with different search and content signals.
+          It uses 30,000 pseudonymized content-item rows from the anonymized starter slice and a same-snapshot 30-day down-trend proxy, not a future outcome.
+          It compares a transparent CTR/volume rule with Logistic Regression using a seeded client-held-out split.
+          On seven held-out clients, the model measured Precision@50 of 0.64, versus 0.42 for the fixed rule and 0.511, the held-out positive-rate reference.
+          The observed lift supports prioritizing pages for editor review; it does not predict future traffic or prove refresh impact.
         </p>
       </div>
     </section>
@@ -247,10 +247,10 @@
     <section id="introduction">
       <h2>Introduction / Problem statement</h2>
       <p>
-        Review capacity is limited, so an editor needs an ordered short list rather than a blanket list of every page. The decision is which pages to inspect for refresh, expansion, CTR review, position protection, pruning, or monitoring.
+        FlyRank's content workflow turns search and page signals into editorial decisions, but review time is finite. The practical question is which content items an editor should inspect first for a refresh, a CTR investigation, position protection, pruning, or monitoring—not which pages a system should change automatically.
       </p>
       <p>
-        A wrong positive wastes editorial time. A wrong negative leaves a potentially useful page unreviewed. The system therefore ranks candidates for inspection; it does not publish changes, delete pages, or promise recovery.
+        A single threshold is easy to explain but captures only a narrow set of signals; a ranking can combine available search and content context to order a crowded queue. Here, the ranking is checked against a same-snapshot down-trend proxy on unseen pseudonymized clients. A high-ranked item is a review candidate, not evidence that a refresh will recover traffic: an editor must verify current query mix, intent, seasonality, and page context before acting.
       </p>
     </section>
 
