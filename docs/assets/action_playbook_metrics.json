@@ -1,0 +1,17 @@
+{
+  "average_precision": 0.5412238933075556,
+  "baseline_precision_at_50": 0.42,
+  "claim_scope": "measured same-snapshot proxy and decision-support ranking; no future outcome or causal claim",
+  "lane": "Refresh / Content Opportunity Scoring",
+  "model_precision_at_20": 0.6,
+  "model_precision_at_50": 0.64,
+  "queue_rows_exported": 100,
+  "roc_auc": 0.5464732381520934,
+  "split_strategy": "client_holdout_seed_42",
+  "target": "current_window_trend_direction_down_proxy",
+  "test_clients": 7,
+  "test_positive_rate": 0.5109524582184002,
+  "test_rows": 6163,
+  "train_clients": 25,
+  "train_rows": 23837
+}

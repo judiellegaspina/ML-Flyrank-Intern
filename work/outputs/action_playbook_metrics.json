@@ -1,6 +1,6 @@
 {
   "average_precision": 0.5412238933075556,
-  "baseline_precision_at_50": 0.46,
+  "baseline_precision_at_50": 0.42,
   "claim_scope": "measured same-snapshot proxy and decision-support ranking; no future outcome or causal claim",
   "lane": "Refresh / Content Opportunity Scoring",
   "model_precision_at_20": 0.6,
